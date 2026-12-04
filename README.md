@@ -8,6 +8,10 @@ It's a free Claude Code skill. No paid APIs, no API keys, no stock footage, no s
 
 A short clip of both presets is in [docs/demo.mp4](docs/demo.mp4).
 
+Demo Short: [neon-stairs](https://youtube.com/shorts/fApLQCBF0qE) (public from December 7, 2026).
+
+Write-up: https://haiderfarooq.dev/blog/melody-bounce-guess-the-song-shorts-in-code
+
 ## How it works
 
 The geometry comes from the music, not the other way round.
