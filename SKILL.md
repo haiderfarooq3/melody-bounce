@@ -19,7 +19,7 @@ Everything runs through `bin/melody-bounce.mjs` in this skill folder. Call it `M
 - `$MB list` shows the tunes. All are public domain and written out by hand: `fur-elise`, `ode-to-joy`, `mountain-king` (speeds up the whole way), `canon-in-d`, `jingle-bells`, `we-wish-you`, `deck-the-halls`, `greensleeves`, `silent-night`.
 
 ## 2. Make the piece
-`$MB new <project>/pieces/<name> --preset grid-bounce --melody fur-elise --seed 4` writes `piece.json` (or `--from fur-elise-grid` / `jingle-bells-stairs` / `mountain-king-stairs` to copy an example). Fields:
+`$MB new <project>/pieces/<name> --preset grid-bounce --melody fur-elise --seed 4` writes `piece.json` (or `--from fur-elise-grid` / `we-wish-you-stairs` / `mountain-king-stairs` to copy an example). Fields:
 
 ```json
 {

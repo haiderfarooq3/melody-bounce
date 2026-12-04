@@ -62,7 +62,7 @@ $MB check pieces/elise                                     # timing, determinism
 `piece.json` is small:
 
 ```json
-{ "preset": "neon-stairs", "melody": "jingle-bells", "seed": 3, "format": "9:16",
+{ "preset": "neon-stairs", "melody": "we-wish-you", "seed": 1, "format": "9:16",
   "palette": "midnight", "voice": "kalimba", "title": "Guess the song",
   "outroText": ["Did you guess it?", "Answer in the comments"] }
 ```
