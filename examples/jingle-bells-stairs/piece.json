@@ -1,0 +1,10 @@
+{
+  "preset": "neon-stairs",
+  "melody": "jingle-bells",
+  "seed": 3,
+  "format": "9:16",
+  "palette": "midnight",
+  "voice": "kalimba",
+  "title": "Guess the song",
+  "outroText": ["Did you guess it?", "Answer in the comments"]
+}

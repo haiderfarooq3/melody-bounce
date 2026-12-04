@@ -1,0 +1,10 @@
+{
+  "preset": "grid-bounce",
+  "melody": "fur-elise",
+  "seed": 4,
+  "format": "9:16",
+  "palette": "plum",
+  "voice": "pluck",
+  "title": "Guess the song",
+  "outroText": ["Did you guess it?", "Answer in the comments"]
+}

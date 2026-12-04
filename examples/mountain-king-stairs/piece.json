@@ -1,0 +1,10 @@
+{
+  "preset": "neon-stairs",
+  "melody": "mountain-king",
+  "seed": 2,
+  "format": "9:16",
+  "palette": "aurora",
+  "voice": "marimba",
+  "title": "It keeps getting faster",
+  "reveal": true
+}
