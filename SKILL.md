@@ -16,6 +16,7 @@ Everything runs through `bin/melody-bounce.mjs` in this skill folder. Call it `M
 ## 1. Pick a preset and a tune
 - `grid-bounce`: the "Guess the song" look. A glowing square moves at 45 degrees through a board of tiles and carves a corridor. Each wall lights up in its note's colour (low notes warm, high notes cool) and sends a ripple through the tiles. On the last note the square stops in a corner and the camera pulls back to show the whole tune drawn on the board.
 - `neon-stairs`: cartoon cats (drawn in code: 8 coats such as ginger, tuxedo, calico, midnight) hop down a glowing staircase at night, one landing per note. Each step lights up as it is built just ahead of the cat. A long note makes a wide step and a high, flipping jump; lower notes drop further. At the end of each phrase the cat lands next to the next cat, who takes over on the same beat, and the cats that finished stay sitting on their steps, nodding along.
+- `studio-drop`: a glossy red ball drops through a dark studio and bounces off floating instruments (xylophone keys, drums, glass tone blocks), one per landing spot, each in its note's colour with a lit top face and a shaded front so it reads as 3D. Same planner as neon-stairs with one performer and no relays (`options.catSize` = ball size, default 100). Palette `studio`, voice `marimba`. Try `zoom: 1.3`.
 - `$MB list` shows the tunes. All are public domain and written out by hand: `fur-elise`, `ode-to-joy`, `mountain-king` (speeds up the whole way), `canon-in-d`, `jingle-bells`, `we-wish-you`, `deck-the-halls`, `greensleeves`, `silent-night`.
 
 ## 2. Make the piece
@@ -38,7 +39,7 @@ Everything runs through `bin/melody-bounce.mjs` in this skill folder. Call it `M
 
 - `melody`: a tune id, or a path to your own tune file (see 5).
 - `seed`: same tune + same seed = the same video, frame for frame. Another seed = another layout.
-- `palette`: grid `plum` (default), `ember`, `mint`; stairs `midnight` (default), `aurora`, `sunset`.
+- `palette`: grid `plum` (default), `ember`, `mint`; stairs `midnight` (default), `aurora`, `sunset`; studio-drop `studio`.
 - `voice` (the hit sound): `pluck` (harp-like, grid default), `kalimba` (stairs default), `musicbox`, `marimba`.
 - `tempo`: multiplies the tune's speed (0.9 = a little slower).
 - `title`: the pill at the top ("" for none). `outroText`: the end lines. `reveal: true` ends on the tune's name and composer instead (for non-guessing videos).

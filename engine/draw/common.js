@@ -24,6 +24,11 @@ export const PALETTES = {
     top: '#04121a', bottom: '#0b2230', stars: '#dff7ff',
     notes: ['#7cff6b', '#39f3c7', '#3fd0ff', '#6f8cff', '#b06bff', '#ff6bd6'], pill: '#effffa', pillInk: '#062028', glow: 1,
   },
+  // studio-drop
+  studio: {
+    top: '#121318', mid: '#0c0d11', bottom: '#060608', ball: [226, 34, 46],
+    notes: ['#ff5a4e', '#ff9f43', '#ffd166', '#7ee081', '#3ec7e0', '#5b8cff', '#b07bff'], pill: '#f5f1ea', pillInk: '#16161c', glow: 1,
+  },
   sunset: {
     top: '#160822', bottom: '#3a1030', stars: '#ffe9d6',
     notes: ['#ffd166', '#ff9f43', '#ff6b6b', '#ff4f9a', '#c56bff', '#6b8bff'], pill: '#fff3e6', pillInk: '#2a0f24', glow: 1,

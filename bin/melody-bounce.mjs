@@ -55,7 +55,7 @@ switch (cmd) {
     break;
   }
   case 'new': {
-    const dest = need('[--preset grid-bounce|neon-stairs] [--melody id] [--from example]');
+    const dest = need('[--preset grid-bounce|neon-stairs|studio-drop] [--melody id] [--from example]');
     if (fs.existsSync(path.join(dest, 'piece.json'))) { console.error(`${dest} already has a piece.json`); process.exit(1); }
     fs.mkdirSync(dest, { recursive: true });
     let piece;

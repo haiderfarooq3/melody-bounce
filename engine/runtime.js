@@ -8,7 +8,7 @@ const canvas = document.getElementById('c');
 const ps = plan.previewScale || 1; // previews render at a smaller size with the same layout
 canvas.width = Math.round(plan.W * ps); canvas.height = Math.round(plan.H * ps);
 await Promise.all([document.fonts.load('700 60px Fredoka'), document.fonts.load('500 40px Fredoka')]);
-const mod = plan.preset === 'neon-stairs' ? await import('./draw/stairs.js') : await import('./draw/grid.js');
+const mod = plan.preset === 'neon-stairs' ? await import('./draw/stairs.js') : plan.preset === 'studio-drop' ? await import('./draw/drop.js') : await import('./draw/grid.js');
 const ctx = canvas.getContext('2d', { alpha: false, willReadFrequently: q.get('read') === '1' });
 if (ps !== 1) { const set = ctx.setTransform.bind(ctx); ctx.setTransform = (a, b, c, d, e, f) => set(a * ps, b * ps, c * ps, d * ps, e * ps, f * ps); }
 const R = mod.create(plan, ctx);
