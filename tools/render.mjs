@@ -120,9 +120,13 @@ export async function exportVideo(pieceDir, plan, planFile, outMp4, { workers = 
   await E.done();
   log(`frames: ${N} in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
   const final = path.join(RENDERS, `final-${tag}.mp4`);
+  // ffmpeg 6 and newer: hold 1 second instead of 10 of unpacked pictures in memory while the sound catches up
+  // (about 1 GB less at 1080x1920); older versions don't know the option, so ask first
+  const SHORTEST = (spawnSync('ffmpeg', ['-hide_banner', '-h', 'long'], { encoding: 'utf8' }).stdout || '').includes('-shortest_buf_duration')
+    ? ['-shortest', '-shortest_buf_duration', '1'] : ['-shortest'];
   const vargs = ['-y', '-hide_banner', '-loglevel', 'error', '-framerate', String(plan.fps), '-i', path.join(FR, 'f%05d.jpg'), '-i', mix,
     '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(plan.fps), '-frames:v', String(N),
-    '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', final];
+    '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', ...SHORTEST, '-movflags', '+faststart', final];
   const r = spawnSync('ffmpeg', vargs, { stdio: 'inherit' });
   if (r.status !== 0) throw new Error('ffmpeg encode failed');
   if (!keepFrames) fs.rmSync(FR, { recursive: true, force: true });
