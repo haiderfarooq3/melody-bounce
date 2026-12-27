@@ -114,4 +114,4 @@ A note is a pitch and octave (C4 = middle C), `:4` is a quarter (`:8.` a dotted 
 
 MIT. See [NOTICE.md](NOTICE.md) for the open source pieces it uses, the bundled font (SIL Open Font License) and the music sources.
 
-Want one made for your product or channel instead? [Pick a style and say what it's for](https://haiderfarooq.dev/content?style=melody-bounce#start).
+Want one made for your product or channel instead? [Pick a style and say what it's for](https://haiderfarooq.dev/content?style=melody-bounce#start). Or ask for [a style of your own](https://haiderfarooq.dev/content?style=own#start), as finished videos or as a skill like this one.
