@@ -2,7 +2,7 @@
 
 Music-synced bounce Shorts, drawn entirely in code. Every bounce plays the next note of a tune: a glowing square carves a corridor through a tiled board and hits a wall on each note ("Guess the song"), or cartoon cats hop down a neon staircase and land on each note.
 
-It's a free Claude Code skill. No paid APIs, no API keys, no stock footage, no samples. Everything runs on your own computer: the tunes are written out by hand from public-domain music, the sound is synthesized in JavaScript, headless Chromium draws each frame on a canvas, and ffmpeg makes the MP4.
+It's a free Claude Code skill. No paid APIs, no API keys, no stock footage, no samples. Everything runs on your own computer: the tunes are written out note by note from public-domain music, the sound is synthesized in JavaScript, headless Chromium draws each frame on a canvas, and ffmpeg makes the MP4.
 
 ![Frames from the two presets](docs/strip.jpg)
 
